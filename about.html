@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Перлини України - Про нас</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9fff9;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #e8f5e9;
+            border-bottom: 2px solid #4CAF50;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav li {
+            width: 120px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 54px;
+            color: #2e7d32;
+            text-decoration: none;
+            text-align: center;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            color: white;
+            background-color: #4CAF50;
+        }
+
+        .about-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            flex-grow: 1;
+            background-color: white;
+            border: 1px solid #c8e6c9;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-top: 40px;
+            margin-bottom: 40px;
+        }
+
+        .about-container h2 {
+            color: #2e7d32;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .about-container p {
+            color: #444;
+            line-height: 1.7;
+            font-size: 1.1rem;
+            text-align: justify;
+            text-indent: 20px;
+        }
+
+        .contacts-block {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px dashed #c8e6c9;
+        }
+
+        .contacts-block h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .contacts-block ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .contacts-block li {
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+            color: #555;
+        }
+
+        .contacts-block strong {
+            color: #2e7d32;
+        }
+
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Перлини України</h1>
+    <p>Найкращі туристичні місця для вашої незабутньої подорожі</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="gallery.html">Галерея</a></li>
+        <li><a href="about.html" class="active">Про нас</a></li>
+    </ul>
+</nav>
+
+<div class="about-container">
+    <h2>Про проєкт та автора</h2>
+    <p>Цей інформаційний ресурс створено з метою дослідження та популяризації найвідоміших природних та архітектурних пам'яток України. Наш край має колосальний туристичний потенціал, який заслуговує на увагу як вітчизняних мандрівників, так і гостей з-за кордону. Ознайомлення з такими локаціями, як Карпати, стародавній Кам'янець-Подільський та унікальні Шацькі озера, дозволяє глибше зрозуміти та оцінити багатство нашої спадщини.</p>
+    
+    <p>Розробка сайту виконана в рамках практичної роботи з вивчення сучасних технологій веб-верстки, зокрема мови розмітки HTML5 та каскадних таблиць стилів CSS3. Особливу увагу приділено побудові гнучких адаптивних структур за допомогою Flexbox, що забезпечує коректне відображення сторінок на будь-яких пристроях — від персональних комп'ютерів до сучасних смартфонів.</p>
+
+    <div class="contacts-block">
+        <h3>Контактна інформація</h3>
+        <ul>
+            <li><strong>Навчальний заклад:</strong> Ліцей "Львівський"</li>
+            <li><strong>Виконавець:</strong> учень 10-А класу Дорофей Остап</li>
+            <li><strong>Рік створення:</strong> 2026 рік</li>
+            <li><strong>Технології:</strong> HTML5, CSS3 (Flexbox Layout), Адаптивний дизайн</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Ліцей "Львівський" | Створено учнем 10-А класу (Дорофей Остап)</p>
+</footer>
+
+</body>
+</html>
